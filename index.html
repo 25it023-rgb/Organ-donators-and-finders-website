@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organ Donors & Finders</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Organ Donors & Finders</h1>
+    <nav>
+      <ul>
+        <li><a href="#donors">Donors</a></li>
+        <li><a href="#finders">Finders</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Connecting Lives Through Organ Donation</h2>
+    <p>Register as a donor or find a match today.</p>
+  </section>
+
+  <section id="donors">
+    <h2>Become a Donor</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="organ">Organ to Donate:</label>
+      <select id="organ" name="organ">
+        <option value="kidney">Kidney</option>
+        <option value="liver">Liver</option>
+        <option value="heart">Heart</option>
+      </select>
+
+      <label for="location">Location:</label>
+      <input type="text" id="location" name="location" required />
+
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <section id="finders">
+    <h2>Find a Donor</h2>
+    <form>
+      <label for="search-organ">Organ Needed:</label>
+      <select id="search-organ" name="search-organ">
+        <option value="kidney">Kidney</option>
+        <option value="liver">Liver</option>
+        <option value="heart">Heart</option>
+      </select>
+
+      <label for="search-location">Location:</label>
+      <input type="text" id="search-location" name="search-location" required />
+
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@organdonors.com</p>
+    <p>Phone: +91-1234567890</p>
+  </footer>
+</body>
+</html>
